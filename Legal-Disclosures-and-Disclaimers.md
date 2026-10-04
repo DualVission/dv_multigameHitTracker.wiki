@@ -21,12 +21,18 @@ Please read the [README](../#legal-disclosures-and-disclaimers) for the most up 
 > 
 > PyQtDarkTheme: MIT License 
 > 
+> PyQt Hotkey Picker: MIT License 
+> 
 > [NDI®](https://docs.ndi.video/all/developing-with-ndi/sdk/licensing) 
 > 
 > [Python](https://docs.python.org/3/license.html) 
 > 
 > [Qt](https://doc.qt.io/qt-6/licensing.html) 
  
+> Randovania: GNU General Public License 
+> 
+> Wind Waker Randomizer: MIT License
+> 
 
 # Copyright and Rights Notices 
 All copyrights are held by their respective owners. 
